@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gano Shakh - Log-Cultivated Ganoderma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Instrument+Serif:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        instrument: ['Instrument Serif', 'serif'],
+                    },
+                    colors: {
+                        neutral: {
+                            850: '#1f1f1f',
+                            900: '#101014',
+                        },
+                        emerald: {
+                            450: '#10b981', // Custom accent
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Animation Base Classes */
+        .animate-on-scroll { opacity: 0; transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        
+        .fade-in { transform: translateY(40px); filter: blur(4px); }
+        .fade-in.animate { opacity: 1; transform: translateY(0); filter: blur(0px); }
+        
+        .slide-up { transform: translateY(50px); filter: blur(3px); }
+        .slide-up.animate { opacity: 1; transform: translateY(0); filter: blur(0px); }
+        
+        .slide-right { transform: translateX(60px); filter: blur(3px); }
+        .slide-right.animate { opacity: 1; transform: translateX(0); filter: blur(0px); }
+
+        .slide-left { transform: translateX(-60px); filter: blur(3px); }
+        .slide-left.animate { opacity: 1; transform: translateX(0); filter: blur(0px); }
+        
+        .scale-in { transform: scale(0.8); filter: blur(5px); }
+        .scale-in.animate { opacity: 1; transform: scale(1); filter: blur(0px); }
+        
+        .rotate-in { transform: rotate(-5deg) scale(0.9); filter: blur(3px); }
+        .rotate-in.animate { opacity: 1; transform: rotate(0deg) scale(1); filter: blur(0px); }
+
+        .text-reveal { opacity: 0; transform: translateY(20px); filter: blur(2px); transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .text-reveal.animate { opacity: 1; transform: translateY(0); filter: blur(0px); }
+
+        .image-reveal { opacity: 0; transform: scale(1.1); filter: blur(5px); transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .image-reveal.animate { opacity: 1; transform: scale(1); filter: blur(0px); }
+
+        /* Stagger Delays */
+        .stagger-1 { transition-delay: 0.1s; }
+        .stagger-2 { transition-delay: 0.2s; }
+        .stagger-3 { transition-delay: 0.3s; }
+        .stagger-4 { transition-delay: 0.4s; }
+        .stagger-5 { transition-delay: 0.5s; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #101014; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #555; }
+
+        /* Hero Parallax */
+        .hero-parallax-bg { will-change: transform; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0"
+  }
+}
+</script>
+</head>
+<body class="bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white antialiased transition-colors duration-300">
+    <div id="root"></div>
+</body>
+</html>
